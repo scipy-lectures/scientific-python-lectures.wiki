@@ -8,3 +8,7 @@ A list of issues that can be tackled during the sprint can be found on:
 https://github.com/scipy-lectures/scipy-lecture-notes/labels/enhancement
 
 Looking forward to working with you at the sprint!
+
+*Goals**
+
+The goals of this sprint is more to work on infrastructure / quality, rather than adding content.
